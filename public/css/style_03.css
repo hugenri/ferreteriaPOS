@@ -1,0 +1,418 @@
+#div-contenido{
+    margin-top: 70px;
+  }
+  .card-img-top {
+    width: 64px; 
+    height: 64px; 
+  }
+  
+  .custom-card {
+    
+    background-color: #51a1f0; 
+  
+  }
+  
+  
+  .custom-card .card-title,
+  .custom-card .card-text {
+    color: #ffffff; 
+  }
+  
+  /*##################################*/
+
+    .modalPopup {
+        display: none;
+        position: fixed;
+        top: 40%;
+        left: 57%;
+        width: 70%;
+        height: 85%;
+        overflow: auto;
+        border: 1px solid #ccc;
+        padding: 20px;
+        background-color: white;
+        margin: 0;
+        z-index: 1100;
+        transform: translate(-50%, -50%);
+        margin-top: 100px;
+    }
+
+    .modalOverlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1000; 
+      display: none;
+  }
+  /* Media query para pantallas pequeñas */
+@media (max-width: 768px) {
+    .modalPopup {
+        width: 90%;  /* El modal ocupará el % del ancho */
+        height: 80%;  /* El modal ocupará el % del alto */
+        left: 50%; /*centrar horizontalmente */
+    }
+}
+   
+    
+/* Estilo solo para inputs con la clase input-underline */
+input.input-underline {
+  border: none; /* Sin bordes */
+  border-bottom: 1px solid #ccc; /* Solo línea inferior */
+  border-radius: 0; /* Sin esquinas redondeadas */
+  outline: none; /* Sin borde al seleccionar */
+  box-shadow: none; /* Sin sombras */
+  background-color: transparent; /* Fondo transparente */
+  padding: 5px 0; /* Espaciado vertical */
+  color: #212529; /* Color más vivo para texto normal */
+  font-weight: 500; /* Peso intermedio del texto */
+}
+
+
+
+/* Ajuste para inputs "readonly" */
+input.input-underline[readonly] {
+  background-color: transparent; /* Fondo transparente para readonly */
+  color: #212529; /* Texto más oscuro y visible */
+  font-weight: 500; /* Texto más definido */
+  cursor: default; /* Cursor no editable */
+}
+
+
+
+/*atosFactura-modal*/
+#datosFactura-modal {
+  display: none;
+  position: fixed;
+  z-index: 1; /* Aparece por encima del contenido */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Fondo oscuro semitransparente */
+  overflow: auto;
+}
+ #datosFactura-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            margin-top: 88px;
+        }
+
+        /* Botón de cerrar */
+        .factura-btn-close {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .factura-btn-close:hover {
+            background-color: #bb2d3b;
+            transform: scale(1.05);
+        }
+
+        /* Card principal */
+        .factura-main-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        /* Header del modal */
+        .factura-invoice-header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 30px;
+            border-bottom: 4px solid #0a58ca;
+        }
+
+        .factura-invoice-header h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .factura-invoice-header p {
+            margin-bottom: 0;
+            font-size: 1rem;
+        }
+
+        .factura-invoice-header strong {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        /* Logo container */
+        .factura-logo-box {
+            background-color: rgb(31, 123, 12);
+            padding: 10px;
+            border-radius: 8px;
+            display: inline-block;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Body del invoice */
+        .factura-invoice-body {
+            background-color: #f8f9fa;
+            padding: 30px;
+        }
+
+        /* Sección de información superior */
+        .factura-info-top {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .factura-info-top p {
+            margin-bottom: 8px;
+            color: #495057;
+            font-size: 0.95rem;
+        }
+
+        /* Badge de estado */
+        .factura-status-badge {
+            background-color: #198754;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            display: inline-block;
+        }
+
+        /* Sección de datos del cliente */
+        .factura-client-section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .factura-client-section h5 {
+            color: #0d6efd;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #e9ecef;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .factura-client-section p {
+            margin-bottom: 12px;
+            color: #495057;
+            font-size: 0.95rem;
+        }
+
+        .factura-client-section strong {
+            color: #212529;
+            font-weight: 600;
+            display: inline-block;
+            min-width: 120px;
+        }
+
+        /* Box de dirección */
+        .factura-address-box {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #0d6efd;
+            margin-top: 10px;
+        }
+
+        .factura-address-box p {
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+
+        /* Sección de tabla de productos */
+        .factura-products-section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Tabla de productos */
+        .factura-table-responsive {
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .factura-products-table {
+            margin-bottom: 0;
+        }
+
+        .factura-products-table thead {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        .factura-products-table thead th {
+            padding: 16px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none;
+        }
+
+        .factura-products-table tbody td {
+            padding: 16px;
+            vertical-align: middle;
+            color: #495057;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .factura-products-table tbody tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        .factura-products-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Sección de totales */
+        .factura-totals-section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Tabla de totales */
+        .factura-tabla-totales {
+            max-width: 450px;
+            margin-left: auto;
+            margin-bottom: 0;
+        }
+
+        .factura-tabla-totales tbody tr td {
+            padding: 12px 20px;
+            font-size: 1rem;
+            border: none;
+        }
+
+        .factura-tabla-totales tbody tr td:first-child {
+            color: #6c757d;
+            font-weight: 500;
+        }
+
+        .factura-tabla-totales tbody tr td:last-child {
+            text-align: right;
+            color: #212529;
+            font-weight: 600;
+        }
+
+        /* Fila del total principal */
+        .factura-total-main-row {
+            border-top: 3px solid #0d6efd !important;
+            font-size: 1.3rem !important;
+        }
+
+        .factura-total-main-row td {
+            color: #0d6efd !important;
+            font-weight: 700 !important;
+            padding-top: 18px !important;
+        }
+
+        /* Box del total en texto */
+        .factura-total-texto-box {
+            background-color: #e7f1ff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            color: #0d6efd !important;
+            font-weight: 600;
+            text-align: center;
+            border: 2px solid #0d6efd;
+            font-size: 0.95rem;
+            margin-top: 5px;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            #datosFactura-container {
+                margin: 10px;
+            }
+
+            .factura-invoice-header {
+                padding: 20px;
+            }
+
+            .factura-invoice-header h1 {
+                font-size: 1.4rem;
+            }
+
+            .factura-invoice-body {
+                padding: 20px;
+            }
+
+            .factura-client-section,
+            .factura-products-section,
+            .factura-totals-section {
+                padding: 20px;
+            }
+
+            .factura-tabla-totales {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            #datosFactura-modal {
+                padding: 10px 0;
+            }
+
+            .factura-invoice-header,
+            .factura-invoice-body,
+            .factura-client-section,
+            .factura-products-section,
+            .factura-totals-section {
+                padding: 15px;
+            }
+
+            .factura-products-table thead th,
+            .factura-products-table tbody td {
+                padding: 12px 8px;
+                font-size: 0.85rem;
+            }
+
+            .factura-tabla-totales tbody tr td {
+                padding: 10px;
+                font-size: 0.9rem;
+            }
+
+            .factura-total-main-row {
+                font-size: 1.1rem !important;
+            }
+        }
+/* fin atosFactura-modal */

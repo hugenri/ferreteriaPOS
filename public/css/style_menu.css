@@ -1,0 +1,823 @@
+/* General styles */
+body {
+  margin: 0em;
+  padding: 0em;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E6EDF3;
+}
+
+
+.horizontal-menu {
+  background-color: #34495e;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1100;
+}
+
+.menu-superior {
+  overflow: hidden;
+  background-color: #34495e;
+  width: calc(100% - 40px);
+  margin: 0 20px;
+  padding: 10px 0;
+}
+
+.menu-superior a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 4px;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.logo-extended {
+  width: 140px;
+  height: 55px;
+  margin-top: -10px;
+  margin-bottom: -10px;
+  display: block;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.user-info img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.user-info span {
+  color: #f2f2f2;
+  font-size: 14px;
+}
+
+.horizontal-menu-dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.horizontal-menu-dropdown .dropbtn {
+  font-size: 12px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 4px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 160px;
+}
+
+.dropdown-content a {
+  float: none;
+  color: #2c3e50;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #069ad9;
+  color: #ffffff;
+}
+
+.dropdown-content a i {
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+
+.horizontal-menu-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Alineación derecha */
+.user-menu {
+  float: right;
+  margin-right: 80px;
+}
+
+.user-menu .dropbtn {
+  padding: 14px 4px;
+}
+
+.user-menu .dropdown-content {
+  right: 0;
+  left: auto;
+}
+
+/* Container and vertical menu styles */
+.vertical-menu {
+  width: 200px;
+  background-color: #34495e;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 78px;
+  z-index: 1;
+  overflow-y: auto;
+}
+
+.vertical-menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vertical-menu li {
+  text-align: left;
+  position: relative;
+}
+
+.vertical-menu li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vertical-menu li a:hover {
+  background-color: #325cf4;
+}
+
+.contenido-main {
+  flex-grow: 1;
+  padding: 20px;
+  margin-left: 200px;
+  padding-top: 20px;
+}
+
+.toggle-menu {
+  display: none;
+  font-size: 30px;
+  background: none;
+  border: none;
+  color: white;
+  padding: 1px;
+  cursor: pointer;
+  position: absolute;
+  top: 7px;
+  right: 20px;
+}
+
+/* Item activo */
+.vertical-menu a.active {
+  background-color: #20c997;
+  font-weight: 600;
+}
+
+/* Dropdown activo */
+.vertical-menu li.dropdown.active>.dropbtn {
+  background-color: #20c997;
+  font-weight: 600;
+}
+
+/* Submenú activo */
+.vertical-menu .dropdown-content a.active {
+  background-color: #20c997;
+}
+
+
+
+
+@media screen and (max-width: 992px) {
+
+  .vertical-menu {
+    display: none;
+    width: 100%;
+    height: 60vh;
+    margin-top: 32px;
+    position: fixed;
+  }
+
+  .toggle-menu {
+    display: block;
+  }
+
+  .vertical-menu ul {
+    flex-direction: column;
+    width: 100%;
+    top: 20px;
+  }
+
+  .vertical-menu.show {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 46px;
+    width: 100%;
+    height: 40vh;
+    position: fixed;
+    overflow-y: auto;
+    z-index: 1900;
+  }
+
+
+  .contenido-main {
+    margin-left: 0;
+  }
+
+  .vertical-menu .dropdown-content {
+    position: relative;
+    width: 100%;
+  }
+
+  .vertical-menu .dropdown:hover .dropdown-content {
+    display: block;
+    position: relative;
+    top: 0;
+  }
+}
+
+/* Dropdown styles */
+.dropdown {
+  position: relative;
+}
+
+.dropdown .dropbtn {
+  display: block;
+  width: 100%;
+  color: white;
+  text-align: left;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.dropdown .dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  min-width: 200px;
+  z-index: 1;
+  top: 100%;
+  left: 0;
+}
+
+.dropdown .dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown .dropdown-content a:hover {
+  background-color: #5699f6;
+}
+
+.vertical-menu .dropdown-content {
+  position: relative;
+  width: 100%;
+}
+
+.vertical-menu .dropdown:hover .dropdown-content {
+  display: block;
+  position: relative;
+  top: 0;
+}
+
+
+/* Estilos para estadisticas ventas */
+
+.stats-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.stats-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: white;
+}
+
+.bg-primary-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-success-gradient {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.bg-warning-gradient {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.bg-info-gradient {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.recent-sales {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.sale-item {
+  border-left: 4px solid #007bff;
+  transition: all 0.3s ease;
+}
+
+.sale-item:hover {
+  background-color: #f8f9fa;
+  border-left-color: #0056b3;
+}
+
+.time-badge {
+  background-color: #e9ecef;
+  color: #6c757d;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 10px;
+}
+
+.product-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.price {
+  font-weight: 700;
+  color: #28a745;
+}
+
+.refresh-btn {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.refresh-btn:hover {
+  transform: rotate(180deg);
+}
+
+/* Fin de estilos para estadisticas ventas */
+
+/*estillo para estadisticas compras */
+
+.stats-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.stats-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: white;
+}
+
+.bg-primary-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-success-gradient {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.bg-warning-gradient {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.bg-info-gradient {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.bg-danger-gradient {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+}
+
+.recent-purchases {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.purchase-item {
+  border-left: 4px solid #28a745;
+  transition: all 0.3s ease;
+}
+
+.purchase-item:hover {
+  background-color: #f8f9fa;
+  border-left-color: #1e7e34;
+}
+
+.pending-item {
+  border-left: 4px solid #ffc107;
+}
+
+.pending-item:hover {
+  border-left-color: #e0a800;
+}
+
+.low-stock-item {
+  border-left: 4px solid #dc3545;
+}
+
+.low-stock-item:hover {
+  border-left-color: #c82333;
+}
+
+.time-badge {
+  background-color: #e9ecef;
+  color: #6c757d;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 10px;
+}
+
+.status-badge {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 8px;
+}
+
+.product-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.price {
+  font-weight: 700;
+  color: #28a745;
+}
+
+.urgent-price {
+  font-weight: 700;
+  color: #dc3545;
+}
+
+.refresh-btn {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.refresh-btn:hover {
+  transform: rotate(180deg);
+}
+
+.stock-level {
+  width: 100%;
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.stock-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.stock-critical {
+  background-color: #dc3545;
+}
+
+.stock-low {
+  background-color: #ffc107;
+}
+
+.stock-normal {
+  background-color: #28a745;
+}
+
+.provider-badge {
+  background-color: #6c757d;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+}
+
+/* Fin de estilos para estadisticas compras */
+
+
+/* Estilo para botones principales - Gradient Azul Moderno */
+.btncrear,
+.btn-primary-custom,
+.btn-action {
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(33, 150, 243, 0.4);
+  letter-spacing: 0.3px;
+}
+
+.btncrear:hover,
+.btn-primary-custom:hover,
+.btn-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(33, 150, 243, 0.6);
+  background: linear-gradient(135deg, #42A5F5 0%, #2196F3 100%);
+}
+
+.btncrear:active,
+.btn-primary-custom:active,
+.btn-action:active {
+  transform: translateY(-1px);
+}
+
+.btncrear.btn-primary {
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%) !important;
+  border: none !important;
+}
+
+
+
+/*estilo paginacion de la tabla*/
+.pagination {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pagination li {
+  margin-right: 5px;
+}
+
+.pagination li a {
+  display: block;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: #1a4d7a;
+  background-color: #ffffff;
+  border: 2px solid #4a9fd8;
+  border-radius: 4px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.pagination li.active a {
+  background-color: #2c7bb6;
+  color: #ffffff;
+  border-color: #2c7bb6;
+}
+
+.pagination li a:hover {
+  background-color: #4a9fd8;
+  color: #ffffff;
+  border-color: #2c7bb6;
+  transform: translateY(-2px);
+}
+
+.pagination li.disabled a {
+  color: #a8c5dd;
+  background-color: #e8f2f8;
+  border-color: #d0e3f0;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+/* Estilos para el dropdown exportar */
+.btn-exportar {
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+    background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-exportar:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+}
+
+.btn-exportar:active {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(0);
+}
+
+.btn-exportar:focus {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: white;
+  box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25);
+  outline: 0;
+}
+
+/* Estilos para los items del dropdown */
+.btn-exportar+.dropdown-menu .dropdown-item:hover {
+  background-color: #eff6ff;
+  color: #3b82f6;
+}
+
+.btn-exportar+.dropdown-menu .dropdown-item:active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+
+/* Estilo del dropdown personalizado */
+
+/* Dropdown personalizado */
+.custom-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.custom-dropdown-menu {
+  display: none;
+  position: fixed;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  z-index: 1050;
+  padding: 0.5rem 0;
+}
+
+.custom-dropdown.show .custom-dropdown-menu {
+  display: block;
+}
+
+.dropdown-item-custom {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  color: #252b32;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: background-color 0.15s ease-in-out;
+  white-space: nowrap;
+}
+
+.dropdown-item-custom:hover {
+  background-color: #f8f9fa;
+  color: #1e2125;
+  text-decoration: none;
+}
+
+.dropdown-item-custom.text-danger {
+  color: #dc3545;
+}
+
+.dropdown-item-custom.text-danger:hover {
+  background-color: #f8f9fa;
+  color: #dc3545;
+}
+
+/* Flecha hacia arriba cuando el dropdown está cerca del borde inferior */
+.custom-dropdown.dropup .custom-dropdown-menu {
+  top: auto;
+  bottom: 100%;
+  margin-top: 0;
+  margin-bottom: 0.125rem;
+}
+
+/* Responsive: ajustar posición en pantallas pequeñas */
+@media (max-width: 768px) {
+  .custom-dropdown-menu {
+    right: -50px;
+    min-width: 140px;
+  }
+}
+
+/* fin estilo Dropdown personalizado */
+
+.select-ancho {
+  width: 90px;
+}
+
+
+.btn-close-red {
+  filter: invert(21%) sepia(96%) saturate(7450%) hue-rotate(357deg) brightness(95%) contrast(119%);
+}
+
+/* Estilo del dropdown personalizado empleado*/
+#empleadoDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+}
+
+#empleadoDropdown.show {
+  display: block;
+}
+
+#empleadoDropdown:not(.show) {
+  display: none;
+}
+
+/* Estilo del breadcrumb */
+.breadcrumb-container {
+  margin-bottom: 1rem;
+}
+
+.breadcrumb-custom {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.breadcrumb-custom li {
+  color: #6c757d;
+}
+
+.breadcrumb-custom li+li:not(:empty)::before {
+  content: "/";
+  margin: 0 0.5rem;
+  color: #adb5bd;
+}
+
+
+.breadcrumb-custom a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.breadcrumb-custom a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-custom .active {
+  color: #212529;
+  font-weight: 600;
+}
+
+/*fin estilo del breadcrumb */
+
+.icono-eliminar {
+  color: red;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.icono-eliminar:hover {
+  color: darkred;
+}

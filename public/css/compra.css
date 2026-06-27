@@ -1,0 +1,401 @@
+  :root {
+        --primary-color: #2563eb;
+        --secondary-color: #64748b;
+        --success-color: #10b981;
+        --danger-color: #ef4444;
+        --warning-color: #f59e0b;
+        --info-color: #06b6d4;
+        --bg-light: #f8fafc;
+        --border-color: #e2e8f0;
+        --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+        --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+        --gradient-start: #0891b2;
+        --gradient-end: #0e7490;
+    }
+
+ 
+ 
+ 
+ /* Header Section */
+    .compra-header {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        box-shadow: var(--shadow-sm);
+    }
+
+    .compra-badge {
+        background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+        color: white;
+        padding: 0.5rem 1.25rem;
+        border-radius: 50px;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-shadow: var(--shadow-md);
+    }
+
+    .fecha-display {
+        background: var(--bg-light);
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-weight: 500;
+        color: var(--secondary-color);
+        border: 1px solid var(--border-color);
+    }
+
+    /* Form Section */
+    .form-section {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow-sm);
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #334155;
+        margin-bottom: 0.5rem;
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 0.025em;
+    }
+
+    .form-control, .form-select {
+        border: 2px solid var(--border-color);
+        border-radius: 8px;
+        padding: 0.625rem 1rem;
+        transition: all 0.2s;
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--info-color);
+        box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.1);
+        outline: none;
+    }
+
+    /* Search Section */
+    .search-section {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow-sm);
+        border: 2px dashed var(--border-color);
+        transition: all 0.3s;
+    }
+
+    .search-section:hover {
+        border-color: var(--info-color);
+        box-shadow: var(--shadow-md);
+    }
+
+    .search-input-wrapper {
+        position: relative;
+    }
+
+    .search-input-wrapper i {
+        position: absolute;
+        left: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--secondary-color);
+    }
+
+    .search-input-wrapper input {
+        padding-left: 2.75rem;
+    }
+
+    /* Empty State */
+    .empty-state {
+        background: linear-gradient(135deg, rgba(8, 145, 178, 0.08) 0%, rgba(14, 116, 144, 0.08) 100%);
+        border: 2px dashed var(--border-color);
+        border-radius: 12px;
+        padding: 3rem 2rem;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    .empty-state i {
+        font-size: 4rem;
+        color: var(--secondary-color);
+        opacity: 0.3;
+        margin-bottom: 1rem;
+    }
+
+    .empty-state h4 {
+        color: var(--secondary-color);
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+
+    .empty-state p {
+        color: var(--secondary-color);
+        opacity: 0.7;
+    }
+
+    /* Products Table */
+    .products-section {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow-sm);
+    }
+
+    .invoice-table-container {
+        border-radius: 8px;
+    }
+
+    #invoice_table {
+        margin-bottom: 0;
+    }
+
+    #invoice_table thead {
+        background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+        color: white;
+    }
+
+    #invoice_table thead th {
+        padding: 1rem;
+        font-weight: 600;
+        border: none;
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 0.025em;
+    }
+
+    #invoice_table tbody tr {
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    #invoice_table tbody tr:hover {
+        background-color: var(--bg-light);
+    }
+
+    #invoice_table tbody td {
+        padding: 1rem;
+        vertical-align: middle;
+    }
+
+    /* Sidebar Panel */
+    .sidebar-panel {
+        position: sticky;
+        top: 100px;
+    }
+
+    .totales-card {
+        background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+        color: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .totales-card h5 {
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        font-size: 1.25rem;
+        border-bottom: 2px solid rgba(255,255,255,0.2);
+        padding-bottom: 0.75rem;
+    }
+
+    .total-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem 0;
+        font-size: 0.95rem;
+    }
+
+    .total-item.main {
+        border-top: 2px solid rgba(255,255,255,0.3);
+        margin-top: 0.75rem;
+        padding-top: 1rem;
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    /* Action Buttons */
+    .action-buttons-sidebar {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .btn-compra {
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.2s;
+        border: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        cursor: pointer;
+    }
+
+    .btn-compra-primary {
+        background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+        color: white;
+    }
+
+    .btn-compra-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .btn-compra-danger {
+        background: var(--danger-color);
+        color: white;
+    }
+
+    .btn-compra-danger:hover {
+        background: #dc2626;
+        transform: translateY(-2px);
+    }
+
+    .btn-compra-success {
+        background: var(--success-color);
+        color: white;
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+
+    .btn-compra-success:hover {
+        background: #059669;
+        transform: translateY(-2px);
+    }
+
+     .dropdown-container-compras {
+    position: relative; /* OBLIGATORIO */
+    }
+
+
+    .dropdown-busqueda-compras {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;          
+    z-index: 2000;
+
+    max-height: 300px;
+    overflow-y: auto;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    background: white;
+    display: none;
+}
+    #resultadoBusqueda .table {
+        margin-bottom: 0;
+    }
+
+    #resultadoBusqueda tbody tr {
+        cursor: pointer;
+    }
+
+    #resultadoBusqueda tbody tr:hover {
+        background-color: var(--bg-light);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 991px) {
+        .sidebar-panel {
+        position: relative;
+        top: auto;
+        bottom: auto;
+        background: white;
+        border-radius: 20px 20px 0 0;
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+        padding: 1rem;
+        margin-top: 1.5rem;
+        max-height: none;
+        overflow: visible;
+        }
+
+        .totales-card {
+            margin-bottom: 1rem;
+            padding: 1rem;
+        }
+
+        .total-item.main {
+            font-size: 1.25rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .compra-header {
+            padding: 1rem;
+        }
+
+        .form-section, .search-section, .products-section {
+            padding: 1rem;
+        }
+
+        .empty-state {
+            padding: 2rem 1rem;
+        }
+
+        .empty-state i {
+            font-size: 3rem;
+        }
+
+        #invoice_table {
+            font-size: 0.875rem;
+        }
+
+        #invoice_table thead th,
+        #invoice_table tbody td {
+            padding: 0.75rem 0.5rem;
+        }
+    }
+
+     /* Remove number arrows */
+    input[type="number"]::-webkit-outer-spin-button,
+    input[type="number"]::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    input[type="number"] {
+        -moz-appearance: textfield;
+    }
+
+     .modal-productos {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        width: 70%;
+        height: 70%;
+        overflow: auto;
+        border: 1px solid #ccc;
+        padding: 20px;
+        background-color: white;
+        margin: 0;
+        z-index: 1;
+        transform: translate(-50%, -50%);
+        /* Esto centra el div */
+    }
+
+    .modal-compra {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    overflow: auto; 
+    border: 1px solid #ccc;
+    padding: 20px;
+    background-color: white; 
+   /* opacity: 0.9;*/
+    margin: 0em;
+    z-index: 1;
+  }

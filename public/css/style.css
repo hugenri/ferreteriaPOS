@@ -1,0 +1,109 @@
+body {
+  margin: 0em;
+  padding: 0em;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E6EDF3;
+}
+
+/*estilo del form*/
+#containerFormLogin {
+  margin-top: 120px;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 20px;
+
+
+}
+
+#formLogin {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+#formLogin .input-group {
+  overflow: hidden;
+
+}
+
+#formLogin .input-group-text {
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-right: none;
+}
+
+#formLogin .form-control {
+  border-top-right-radius: 30px !important;
+  border-bottom-right-radius: 30px !important;
+  border-left: none;
+}
+
+#formLogin .input-group-text,
+.form-control {
+  border-color: #ced4da;
+}
+
+#validationMessage-div {
+  margin-top: 20px;
+}
+
+#validationMessages {
+  color: red;
+  background-color: #cff8cf;
+}
+
+.image-container img {
+  display: inline-block;
+}
+
+.img1 {
+
+  width: 340px;
+  height: 130px;
+}
+
+/*fin estilo del form login*/
+
+.card-img-top {
+  width: 64px;
+  height: 64px;
+}
+
+.custom-card {
+
+  background-color: #def8ae;
+
+}
+
+
+.custom-card .card-title,
+.custom-card .card-text {
+  color: #ffffff;
+}
+
+/*estilo popup*/
+.modalPopup {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: rgb(5, 5, 5);
+  opacity: 1;
+  margin: 0em;
+  z-index: 1300;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}

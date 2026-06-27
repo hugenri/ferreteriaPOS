@@ -1,0 +1,164 @@
+body.popup-open { 
+  position: fixed;
+  width: 100%;
+}
+
+/*estilo popup*/
+.popup {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+  /* opacity: 0.9;*/
+  margin: 0em;
+  z-index: 1500;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+
+
+/*columna estatus*/
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* --------*/
+.sort-arrow {
+  display: none;
+}
+
+.sort.asc .sort-arrow {
+  display: inline-block;
+  content: "▲";
+}
+
+.sort.desc .sort-arrow {
+  display: inline-block;
+  content: "▼";
+}
+
+/*------*/
+.btncrear {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-radius: 30px;
+}
+
+.btnExportar {
+  border-radius: 30px;
+}
+
+
+.estado-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.estado-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: bold;
+  background-color: #d1f7c4;
+  /* Fondo común */
+  color: #2b7d2b;
+  /* Color del texto */
+}
+
+.estado-badge i {
+  margin-right: 0.5rem;
+  /* Espacio entre el ícono y el texto */
+}
+
+.estado-badge.entregado {
+  background-color: #d1f7c4;
+  color: #2b7d2b;
+}
+
+.estado-badge.cancelado {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.estado-badge.pendiente {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+
+
+.form-floating textarea.form-control {
+  height: 100px !important;
+}
+
+
+.form-floating input.form-control,
+.form-floating textarea.form-control {
+  padding-top: 0.567rem;
+}
+
+.form-floating label {
+  padding-top: 0.567rem;
+}
+
+.custom-file-input {
+  width: 100%;
+  /* Ocupa todo el ancho */
+  padding: 10px;
+  cursor: pointer;
+}
+
+.card.border-blue {
+  border: 2px solid #7996b8;
+}
+
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  display: none;
+}
+
+/* Estilo solo para mostrar  el overlay */
+
+.show {
+  display: block;
+}
+  
+
+
+#cash-register {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: #f8fafc;
+  margin: 0em;
+  z-index: 1500;
+}
+
